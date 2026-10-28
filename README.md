@@ -1,4 +1,4 @@
-# 🏏 Odd or Eve
+# Odd or Eve
 
 **Hand cricket against the computer, right in your terminal.**
 
@@ -13,7 +13,7 @@ Inspired by the traditional Indian hand game Odd or Eve (Hand Cricket), this pro
 
 It uses only the Python standard library. The scoring rules are kept in small, pure functions, and every input is validated, so typos, blank lines and out-of-range numbers are asked again instead of crashing the game. A test suite covers the rules, the input handling and complete games.
 
-> 🎥 **Sequel:** [Odd_or_Eve_CV](https://github.com/Ishaan7497/Odd_or_Eve_CV) plays the same game with real hand gestures through a webcam, using computer vision.
+> **Sequel:** [Odd_or_Eve_CV](https://github.com/Ishaan7497/Odd_or_Eve_CV) plays the same game with real hand gestures through a webcam, using computer vision.
 
 ## Why I built this
 
